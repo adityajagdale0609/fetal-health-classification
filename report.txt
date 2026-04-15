@@ -1,0 +1,15 @@
+Confusion Matrix:
+[[328   4   1]
+ [ 14  49   1]
+ [  1   1  27]]
+
+Classification Report:
+              precision    recall  f1-score   support
+
+         1.0       0.96      0.98      0.97       333
+         2.0       0.91      0.77      0.83        64
+         3.0       0.93      0.93      0.93        29
+
+    accuracy                           0.95       426
+   macro avg       0.93      0.89      0.91       426
+weighted avg       0.95      0.95      0.95       426
